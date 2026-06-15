@@ -104,7 +104,7 @@ Ao redistribuir a potência entre os carregadores e evitar picos de demanda, o s
 
 Link do vídeo no YouTube:
 
-``
+`https://youtu.be/CWKiFh6vI1I`
 
 ## Observação
 
